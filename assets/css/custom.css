@@ -1,0 +1,337 @@
+/* =========================================
+   2. Typography (Fonts & Text)
+   ========================================= */
+body {
+    font-family: 'Poppins', sans-serif !important;
+    color: #d1d1d1 !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Raleway', sans-serif !important;
+    font-weight: 700 !important;
+    color: #00d2ff !important;
+    letter-spacing: 1px;
+}
+
+p {
+    line-height: 1.8 !important; 
+    font-size: 1.1rem !important;
+}
+
+/* =========================================
+   3. Buttons & Links
+   ========================================= */
+a {
+    color: #ff5722 !important;
+    transition: all 0.3s ease;
+}
+a:hover {
+    color: #00d2ff !important;
+    text-decoration: underline;
+}
+
+.btn {
+    background-color: #00d2ff !important;
+    color: #000000 !important;
+    border-radius: 50px !important; 
+    border: 2px solid #00d2ff !important;
+    padding: 10px 25px !important;
+}
+.btn:hover, .btn:active {
+    background-color: #000000 !important;
+    color: #00d2ff !important;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4) !important;
+}
+
+/* =========================================
+   4. Spacing, Layout & Content Blocks
+   ========================================= */
+section, .section {
+    padding: 80px 0 !important; 
+}
+
+.resume-item, .portfolio-content, .about .content, .service-item {
+    padding: 25px !important;
+    border: 1px solid #333 !important;
+    border-radius: 15px !important; 
+    box-shadow: 0 10px 20px rgba(0, 210, 255, 0.1) !important; 
+    margin-bottom: 25px !important;
+    background-color: #111 !important;
+}
+
+/* =========================================
+   5. Selected Components (Header & Back to Top)
+   ========================================= */
+.header {
+    background-color: rgba(0, 0, 0, 0.95) !important; 
+    border-bottom: 2px solid #00d2ff !important;
+    box-shadow: 0 2px 10px rgba(0, 210, 255, 0.2) !important;
+    padding: 15px 0 !important;
+}
+.header .sitename {
+    color: #00d2ff !important;
+}
+.header .navmenu a {
+    color: #d1d1d1 !important;
+}
+.header .navmenu a:hover, .header .navmenu a.active {
+    color: #ff5722 !important;
+}
+
+.scroll-top {
+    background-color: #ff5722 !important; 
+    border-radius: 50% !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.4) !important;
+}
+.scroll-top:hover {
+    background-color: #00d2ff !important; 
+}
+
+/* =========================================
+   LW9 Complementary Task: Lists
+   ========================================= */
+
+/* 1. Unordered List (Technologies I Use) */
+#services .container ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+#services .container ul li {
+    position: relative !important;
+    padding-left: 25px !important;
+    margin-bottom: 10px !important;
+    font-size: 1.05rem !important;
+    color: #d1d1d1 !important;
+}
+
+/* Add Checkmark */
+#services .container ul > li::before {
+    content: "\2714" !important; 
+    position: absolute !important;
+    left: 0 !important;
+    top: 2px !important;
+    color: #00d2ff !important; 
+    font-weight: bold !important;
+    font-size: 1.1rem !important;
+}
+
+/* 2. Nested List (Inside Programming Languages) */
+#services .container ul ul {
+    margin-top: 10px !important;
+    margin-left: 20px !important;
+    list-style: none !important;
+}
+
+#services .container ul ul li {
+    position: relative !important;
+    padding-left: 20px !important;
+    color: #aaaaaa !important;
+    font-style: italic !important;
+    font-size: 0.95rem !important;
+}
+
+/* Add Square to Nested List */
+#services .container ul ul > li::before {
+    content: "\25AA" !important; 
+    position: absolute !important;
+    left: 0 !important;
+    top: 2px !important;
+    color: #ff5722 !important; 
+    font-size: 1.2rem !important;
+
+}
+    /* 3. Ordered List (Steps to Develop a Website) - Custom Blue Circles */
+#services .container ol {
+    list-style: none !important;
+    counter-reset: custom-counter !important;
+    padding-left: 0 !important;
+}
+
+#services .container ol li {
+    position: relative !important;
+    padding-left: 40px !important;
+    margin-bottom: 15px !important;
+    font-size: 1.05rem !important;
+    line-height: 1.5 !important;
+    counter-increment: custom-counter !important;
+}
+
+/* The custom blue circle number */
+#services .container ol li::before {
+    content: counter(custom-counter) !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    background-color: #00d2ff !important; 
+    color: #000000 !important; 
+    font-weight: bold !important;
+    width: 25px !important;
+    height: 25px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 0.9rem !important;
+
+}
+
+/* =========================================
+   LW9 Complementary Task: Table Styles
+   ========================================= */
+.table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    box-shadow: 0 5px 15px rgba(0, 210, 255, 0.2) !important;
+}
+
+.table thead th {
+    background-color: #00d2ff !important; 
+    color: #000000 !important;
+    font-weight: bold !important;
+    text-align: center !important;
+    padding: 15px !important;
+    border: none !important;
+}
+
+.table tbody td {
+    padding: 15px !important;
+    text-align: center !important;
+    border-bottom: 1px solid #333 !important;
+    color: #d1d1d1 !important;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #111 !important;
+}
+
+.table tbody tr:hover {
+    background-color: #222 !important;
+    transition: background-color 0.3s ease;
+}
+
+/* =========================================
+   LW10 Complementary Task: Animations
+   ========================================= */
+
+/* 1. Services Page Animated Gradient */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+#services {
+    background: linear-gradient(-45deg, #000000, #001f3f, #000000, #002b55) !important;
+    background-size: 400% 400% !important;
+    animation: gradientBG 10s ease infinite !important;
+}
+
+/* 2. About Page Animated Shapes (Floating & Rotating) */
+@keyframes floatShape {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(180deg); }
+    100% { transform: translateY(0px) rotate(360deg); }
+}
+
+.shape-1 {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-color: rgba(0, 210, 255, 0.2);
+    border-radius: 50%;
+    top: 10%;
+    right: 10%;
+    animation: floatShape 8s infinite ease-in-out;
+    z-index: 0;
+}
+
+.shape-2 {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 80px solid rgba(255, 87, 34, 0.2);
+    bottom: 10%;
+    left: 5%;
+    animation: floatShape 10s infinite alternate ease-in-out;
+    z-index: 0;
+}
+
+/* =========================================
+   LW11: Contact Form Styling
+   ========================================= */
+
+/* Make all form inputs match the dark theme */
+.form-control {
+    background-color: #111 !important;
+    color: #d1d1d1 !important;
+    border: 1px solid #333 !important;
+    padding: 10px 15px !important;
+}
+
+.form-control:focus {
+    background-color: #111 !important;
+    color: #fff !important;
+    border-color: #00d2ff !important; /* Blue border on focus */
+    box-shadow: 0 0 0 0.25rem rgba(0, 210, 255, 0.25) !important;
+}
+
+/* Form labels */
+.form-group label {
+    color: #00d2ff !important;
+    font-weight: 500 !important;
+    margin-bottom: 5px !important;
+}
+
+/* Submit and Clear buttons */
+#submitBtn {
+    background-color: #00d2ff !important;
+    color: #000000 !important;
+    border: none !important;
+    border-radius: 50px !important;
+    padding: 10px 30px !important;
+    font-weight: bold !important;
+    transition: all 0.3s !important;
+}
+
+#submitBtn:hover:not(:disabled) {
+    background-color: #ff5722 !important; /* Turns orange on hover */
+    color: #ffffff !important;
+}
+
+#submitBtn:disabled {
+    background-color: #555 !important;
+    color: #888 !important;
+    cursor: not-allowed !important;
+}
+
+#clearBtn {
+    background-color: transparent !important;
+    color: #ff5722 !important;
+    border: 2px solid #ff5722 !important;
+    border-radius: 50px !important;
+    padding: 10px 30px !important;
+    font-weight: bold !important;
+    transition: all 0.3s !important;
+}
+
+#clearBtn:hover {
+    background-color: #ff5722 !important;
+    color: #000000 !important;
+}
+
+/* Output Area Styling */
+#outputArea {
+    background-color: #111 !important;
+    border: 1px solid #00d2ff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 5px 15px rgba(0, 210, 255, 0.2) !important;
+}
+
+#outputArea h4, #outputArea h5 {
+    color: #00d2ff !important;
+}
